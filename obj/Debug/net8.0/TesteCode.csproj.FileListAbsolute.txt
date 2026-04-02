@@ -1,0 +1,14 @@
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\bin\Debug\net8.0\TesteCode.exe
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\bin\Debug\net8.0\TesteCode.deps.json
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\bin\Debug\net8.0\TesteCode.runtimeconfig.json
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\bin\Debug\net8.0\TesteCode.dll
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\bin\Debug\net8.0\TesteCode.pdb
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.AssemblyInfoInputs.cache
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.AssemblyInfo.cs
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.csproj.CoreCompileInputs.cache
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.dll
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\refint\TesteCode.dll
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.pdb
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\TesteCode.genruntimeconfig.cache
+C:\Users\Jhonatan Pecarara\Documents\Estudos\TesteCode\TesteCode\obj\Debug\net8.0\ref\TesteCode.dll
